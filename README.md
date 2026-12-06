@@ -130,13 +130,19 @@ Solving programming challenges and real world problems.
 
 ---
 
-## 📈 GitHub Contribution Activity
+
+<h2 align="center">📈 My Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=danyal2419&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
+  <a href="https://github.com/danyal2419">
+    <img src="https://img.shields.io/badge/View-My%20GitHub%20Contributions-7B2FF7?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
----
+<p align="center">
+  <i>Consistently learning, building and contributing to projects.</i>
+</p>
+
 
 ## 🤝 Let's Connect
 
