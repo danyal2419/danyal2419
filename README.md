@@ -1,105 +1,190 @@
-
-<!-- ================= HEADER ================= -->
+<!-- ================= ANIMATED HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:30105E,100:007CF0&height=240&section=header&text=DANYAL%20NIAZ&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=22&descAlignY=60&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020,50:172554,100:0891B2&height=240&section=header&text=DANYAL%20NIAZ&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=22&descAlignY=60&animation=fadeIn" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Python+%7C+C%2B%2B+%7C+C%23;Building+Ideas+Into+Reality!" alt="Typing Animation" />
-</p>
+<!-- ================= TYPING ANIMATION ================= -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Open%20To%20Work-00C853?style=for-the-badge" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Python+%7C+C%2B%2B+%7C+C%23;Building+Ideas+Into+Reality!" alt="Typing Animation" />
+</p>
+
+<!-- ================= PROFILE BADGES ================= -->
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-172554?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Status-Open%20To%20Work-0891B2?style=for-the-badge&logo=handshake&logoColor=white" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
 
-Hi, I'm **Danyal Niaz** a passionate Full Stack Developer from **Lahore Pakistan**.
 
-I'm currently pursuing my **Bachelor of Science in Computer Science (7th Semester)**.
+<!-- ================= ABOUT ME ================= -->
 
-I enjoy building modern applications developing backend systems and exploring cloud technologies.
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
-- 🎓 BS Computer Science  7th Semester
-- 💻 Passionate Full Stack Developer
-- 🌍 Lahore Pakistan
-- 🚀 Modern Software Development
-- ☁️ Cloud Computing Enthusiast
-- 📚 Always learning new technologies
-- 🤝 Open to Job
-
----
-
-## ⚡ Technologies & Tools
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,cs" height="60" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1500&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Passionate+Full+Stack+Developer;Computer+Science+Student;Always+Learning+%26+Building" alt="About Me Animation"/>
 </p>
-
-### 🎨 Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" height="60" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" height="60" />
-</p>
-
-### ☁️ Cloud Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp" height="60" />
-</p>
-
-### 🛠️ Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="60" />
-</p>
-
----
-
-## 🚀 What I Do
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="65%" valign="top">
 
-### 🌐 Frontend Development
+### Hi, I'm Danyal Niaz! 👋
 
-Building responsive and interactive user interfaces.
+I'm a passionate **Full Stack Developer** from Lahore Pakistan currently pursuing my **BS Computer Science 7th Semester**.
+
+I love transforming ideas into modern scalable and user friendly software applications.
+
+My interests include software development backend engineering cloud computing and software development.
+
+**What drives me?**
+
+- 🚀 Building real world applications.
+- 💻 Writing clean and efficient code.
+- 🌐 Exploring modern technologies.
+- ☁️ Learning cloud platforms.
+- 🧠 Improving problem solving skills.
+- 🤝 Collaborating with developers.
 
 </td>
-<td width="50%" align="center">
+<td width="35%" align="center" valign="middle">
 
-### ⚙️ Backend Development
-
-Developing server side applications and APIs.
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="230" alt="Developer Coding Animation"/>
 
 </td>
 </tr>
+</table>
+
+### 🎓 Quick Information
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Name-Danyal%20Niaz-172554?style=flat-square&labelColor=0B1020"/>
+  <img src="https://img.shields.io/badge/Degree-BS%20Computer%20Science-172554?style=flat-square&labelColor=0B1020"/>
+  <img src="https://img.shields.io/badge/Semester-7th-172554?style=flat-square&labelColor=0B1020"/>
+  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-0891B2?style=flat-square&labelColor=0B1020"/>
+</p>
+
+---
+
+
+<!-- ================= TECHNICAL SKILLS ================= -->
+
+<h2 align="center">⚡ TECHNICAL SKILLS & TECHNOLOGIES</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=My+Development+Toolkit;Technologies+I+Work+With;Always+Exploring+New+Tools" alt="Skills Animation"/>
+</p>
+
+<!-- PROGRAMMING LANGUAGES -->
+
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,cs,js" height="65" />
+</p>
+
+<!-- FRONTEND -->
+
+<h3 align="center">🎨 Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" height="65" />
+</p>
+
+<!-- BACKEND -->
+
+<h3 align="center">⚙️ Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" height="65" />
+</p>
+
+<!-- CLOUD -->
+
+<h3 align="center">☁️ Cloud Computing</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp" height="65" />
+</p>
+
+<!-- TOOLS -->
+
+<h3 align="center">🛠️ Development Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="65" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Development-172554?style=for-the-badge&logo=react&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/Backend-Development-172554?style=for-the-badge&logo=nodedotjs&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/Cloud-Computing-172554?style=for-the-badge&logo=icloud&logoColor=22D3EE"/>
+</p>
+
+---
+
+
+<!-- ================= WHAT I DO ================= -->
+
+<h2 align="center">🚀 WHAT I DO</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Turning+Ideas+Into+Solutions;Building+Modern+Digital+Experiences;Developing+Scalable+Applications" alt="What I Do Animation"/>
+</p>
+
+<table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
-### ☁️ Cloud Computing
+<h3>🌐 Frontend Engineering</h3>
 
-Exploring AWS Azure and Google Cloud.
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="45"/>
+
+<p>
+Building modern responsive and interactive user interfaces with React Next.js and modern frontend technologies.
+</p>
 
 </td>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
-### 🧠 Problem Solving
+<h3>⚙️ Backend Engineering</h3>
 
-Solving programming challenges and real world problems.
+<img src="https://skillicons.dev/icons?i=nodejs,express" height="45"/>
+
+<p>
+Developing backend applications REST APIs server side functionality and database integrations.
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>☁️ Cloud Computing</h3>
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp" height="45"/>
+
+<p>
+Exploring cloud platforms application deployment cloud infrastructure and scalable solutions.
+</p>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>🧠 Software Development</h3>
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,cs" height="45"/>
+
+<p>
+Solving programming challenges and developing efficient software solutions using multiple programming languages.
+</p>
 
 </td>
 </tr>
@@ -107,73 +192,149 @@ Solving programming challenges and real world problems.
 
 ---
 
-## 📂 Featured Projects
+## 💡 My Development Philosophy
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Clean%20Code-Quality-172554?style=for-the-badge&logo=codementor&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/Continuous-Learning-172554?style=for-the-badge&logo=bookstack&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/Problem-Solving-172554?style=for-the-badge&logo=leetcode&logoColor=22D3EE"/>
+</p>
+
+---
+
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Things+I've+Built;Projects+That+Showcase+My+Skills;Building+Solutions+Through+Code" alt="Projects Animation"/>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💻 DecodeLabs</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Full%20Stack-Web%20Development-172554?style=flat-square"/>
+</p>
+
+<p align="center">
+A full stack development project showcasing modern frontend and backend development.
+</p>
+
+<p align="center">
+  <a href="https://github.com/danyal2419/DecodeLabs-Internship">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">⚡ More Projects</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-172554?style=flat-square"/>
+</p>
+
+<p align="center">
+Explore my other repositories coding experiments and software development projects.
+</p>
 
 <p align="center">
   <a href="https://github.com/danyal2419?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>More projects coming soon...</b>
+</p>
+
+---
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=My+GitHub+Journey;Consistency+Through+Code;Learning+Building+And+Growing" alt="GitHub Analytics Animation"/>
+</p>
+
+<!-- GITHUB STATS -->
+
+<h3 align="center">⚡ GitHub Statistics</h3>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-stats.vercel.app/api?username=danyal2419&show_icons=false&hide_rank=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="GitHub Stats"/>
+</p>
+
+<!-- TOP LANGUAGES -->
+
+<h3 align="center">💻 Most Used Languages</h3>
+
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danyal2419&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="Top Languages"/>
+</p>
+
+<!-- CONTRIBUTION STREAK -->
+
+<h3 align="center">🔥 Contribution Streak</h3>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=danyal2419&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" alt="GitHub Streak"/>
+</p>
+
+<!-- GITHUB PROFILE -->
+
+<p align="center">
+  <a href="https://github.com/danyal2419">
+    <img src="https://img.shields.io/badge/Visit%20My-GitHub%20Profile-172554?style=for-the-badge&logo=github&logoColor=22D3EE"/>
   </a>
 </p>
 
 ---
+<!-- ================= LET'S CONNECT ================= -->
 
-## 📊 GitHub Statistics
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=danyal2419&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danyal2419&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Let's+Build+Something+Amazing;Open+To+New+Opportunities;Feel+Free+To+Connect" alt="Connect Animation"/>
 </p>
 
 <p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=danyal2419&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-
-<h2 align="center">📈 My Contribution Activity</h2>
-
-<p align="center">
-  <a href="https://github.com/danyal2419">
-    <img src="https://img.shields.io/badge/View-My%20GitHub%20Contributions-7B2FF7?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Consistently learning, building and contributing to projects.</i>
-</p>
-
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/danyal2419">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
   <a href="https://www.linkedin.com/in/danyal-niaz">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-172554?style=for-the-badge&logo=linkedin&logoColor=22D3EE"/>
   </a>
+
+  <a href="https://github.com/danyal2419">
+    <img src="https://img.shields.io/badge/GitHub-Follow-172554?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+  </a>
+
   <a href="mailto:danyalniaz372@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-172554?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
   </a>
 </p>
 
+<br/>
+
 <p align="center">
-  📍 Lahore Pakistan
+  <b>💬 Have an idea or opportunity? Let's talk!</b>
 </p>
 
 <p align="center">
-  💼 Open to Full Stack Developer Jobs Internships & Collaboration
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:172554,100:0891B2&height=120&section=footer" width="100%" alt="Footer"/>
 </p>
-
----
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,50:30105E,100:050505&height=150&section=footer" width="100%" />
+  <b>© 2026 Danyal Niaz | Built with passion and code 💙</b>
 </p>
 
-<h3 align="center">⚡ CODE • CREATE • INNOVATE • DEPLOY ⚡</h3>
 
-<p align="center">
-  <i>"Turning ideas into reality one line of code at a time."</i>
-</p>
+
