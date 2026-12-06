@@ -296,14 +296,6 @@ A full-stack internship project showcasing frontend development, backend functio
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=My+GitHub+Journey;Consistency+Through+Code;Learning+Building+And+Growing" alt="GitHub Analytics Animation"/>
 </p>
 
-<!-- GITHUB STATS -->
-
-<h3 align="center">⚡ GitHub Statistics</h3>
-
-<p align="center">
-  <img width="70%" src="https://github-stats-extended.vercel.app/api?username=danyal2419&show_icons=false&hide_rank=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="GitHub Stats"/>
-</p>
-
 <!-- TOP LANGUAGES -->
 
 <h3 align="center">💻 Most Used Languages</h3>
