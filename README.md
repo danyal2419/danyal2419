@@ -207,58 +207,87 @@ Solving programming challenges and developing efficient software solutions using
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Things+I've+Built;Projects+That+Showcase+My+Skills;Building+Solutions+Through+Code" alt="Projects Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Things+I've+Built;Turning+Ideas+Into+Reality;Projects+That+Showcase+My+Skills" alt="Projects Animation"/>
 </p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<h3 align="center">💻 DecodeLabs</h3>
+<h3>🌿 Greenhouse Co.</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Full%20Stack-Web%20Development-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT-01-172554?style=flat-square&logo=leaf&logoColor=22D3EE"/>
+
+<p>
+An indoor plants website designed to showcase plants and create a modern online browsing experience.
 </p>
 
-<p align="center">
-A full stack development project showcasing modern frontend and backend development.
-</p>
-
-<p align="center">
-  <a href="https://github.com/danyal2419/DecodeLabs-Internship">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<a href="https://greenhouse-co-six.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </td>
 
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<h3 align="center">⚡ More Projects</h3>
+<h3>🏢 Property Prime Time</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Explore-My%20Repositories-172554?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT-02-172554?style=flat-square&logo=homeadvisor&logoColor=22D3EE"/>
+
+<p>
+A property appraiser and consultancy website built to present property-related services professionally.
 </p>
 
-<p align="center">
-Explore my other repositories coding experiments and software development projects.
+<a href="https://imran-property-prime-time.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h3>📊 Federal Interest Rate Analysis</h3>
+
+<img src="https://img.shields.io/badge/PROJECT-03-172554?style=flat-square&logo=python&logoColor=22D3EE"/>
+
+<p>
+A Probability and Statistics project analyzing the impact of Federal Interest Rates on major U.S. investment banks using historical financial data.
 </p>
 
-<p align="center">
-  <a href="https://github.com/danyal2419?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20ALL-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://github.com/danyal2419/Impact-of-Federal-Interest-Rates-on-U.S.-Investment-Banks-">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top" align="center">
+
+<h3>💻 DecodeLabs</h3>
+
+<img src="https://img.shields.io/badge/PROJECT-04-172554?style=flat-square&logo=react&logoColor=22D3EE"/>
+
+<p>
+A full-stack internship project showcasing frontend development, backend functionality and modern web application development.
 </p>
+
+<a href="https://github.com/danyal2419/DecodeLabs-Internship">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
 
+<br/>
+
 <p align="center">
-  <b>More projects coming soon...</b>
+  <b>Building Learning & Creating More Every Day 💙</b>
 </p>
 
 ---
+
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
