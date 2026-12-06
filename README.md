@@ -1,10 +1,10 @@
-<!-- ================= ANIMATED HEADER ================= -->
+<!-- =================  HEADER ================= -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020,50:172554,100:0891B2&height=240&section=header&text=DANYAL%20NIAZ&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=22&descAlignY=60&animation=fadeIn" width="100%" />
 </p>
 
-<!-- ================= TYPING ANIMATION ================= -->
+<!-- ================= TYPING  ================= -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Python+%7C+C%2B%2B+%7C+C%23;Building+Ideas+Into+Reality!" alt="Typing Animation" />
