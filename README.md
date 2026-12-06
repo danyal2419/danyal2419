@@ -301,7 +301,7 @@ A full-stack internship project showcasing frontend development, backend functio
 <h3 align="center">⚡ GitHub Statistics</h3>
 
 <p align="center">
-  <img width="70%" src="https://github-readme-stats.vercel.app/api?username=danyal2419&show_icons=false&hide_rank=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="GitHub Stats"/>
+  <img width="70%" src="https://github-stats-extended.vercel.app/api?username=danyal2419&show_icons=false&hide_rank=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="GitHub Stats"/>
 </p>
 
 <!-- TOP LANGUAGES -->
@@ -309,7 +309,7 @@ A full-stack internship project showcasing frontend development, backend functio
 <h3 align="center">💻 Most Used Languages</h3>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danyal2419&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="Top Languages"/>
+ <img width="55%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=danyal2419&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=FFFFFF" alt="Top Languages"/>
 </p>
 
 <!-- CONTRIBUTION STREAK -->
